@@ -1,0 +1,42 @@
+FERNHOLLOW CARD SERVICES
+LEONARD MALLORY	Statement date: 28 June 2025
+13 Orchard Row	Card number: **** **** **** 8867
+Dunmere	Account reference: 45758854
+UD10 5HU
+
+TRANSACTIONS
+Date	Posted	Description	Amount
+01 Jun	01 Jun	TAXI SERVICES	43.82
+05 Jun	07 Jun	BUTCHER & DELI	49.83
+05 Jun	06 Jun	DRY CLEANERS	30.70
+09 Jun	11 Jun	TRAIN TICKETS	36.32
+11 Jun	13 Jun	BOOKSHOP ON MAIN	83.56
+11 Jun	12 Jun	HARDWARE DEPOT	15.55
+11 Jun	12 Jun	SPORTS SHOP	45.78
+12 Jun	14 Jun	ONLINE MARKET	8.00
+12 Jun	14 Jun	HARDWARE DEPOT REFUND	-45.88
+14 Jun	15 Jun	HARDWARE DEPOT	6.42
+14 Jun	16 Jun	GARDEN CENTRE	226.48
+14 Jun	14 Jun	HOTEL LAKEVIEW	336.75
+16 Jun	16 Jun	CORNER BAKERY	20.34
+20 Jun	20 Jun	PIZZA KITCHEN	42.76
+21 Jun	23 Jun	HARDWARE DEPOT	23.37
+23 Jun	25 Jun	HARDWARE DEPOT	352.97
+25 Jun	25 Jun	TAXI SERVICES	33.46
+26 Jun	28 Jun	DRY CLEANERS	25.75
+27 Jun	28 Jun	ONLINE MARKET	382.32
+21 Jun		PAYMENT RECEIVED - THANK YOU	-172.11
+
+ACCOUNT SUMMARY
+Previous balance	208.83
+Payments	-172.11
+New purchases	1,764.18
+Refunds	-45.88
+New balance	1,755.02
+Credit limit	2,500.00
+Available credit	744.98
+Minimum payment due	52.65
+Payment due by: 21 July 2025
+
+SPECIMEN - fictional statement made for a shredder test. Not a real account.
+Fernhollow Card Services is not a real company.

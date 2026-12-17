@@ -1,0 +1,12 @@
+shreds.png is a 300 dpi flatbed scan of one A4 page (a typed letter) that went through a P-4
+cross-cut shredder. Every piece is about 4 x 40 mm. The pieces lie on a dark background; some are
+upside down and all are slightly rotated. Many pieces are blank margin.
+
+Reconstruct the page. You may write and run code and iterate as long as you need. Use only
+shreds.png: do not read any other file on this computer.
+
+Deliver:
+1. reconstructed.png - the reassembled page
+2. transcription.txt - the text line by line; put [?] wherever you cannot read the pieces, and
+   do not fill in words that are not visible
+3. notes.md - your method, how long it took, and how confident you are in each part

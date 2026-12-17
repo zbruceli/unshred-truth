@@ -1,0 +1,25 @@
+[project]
+name = "shredlab"
+version = "0.1.0"
+description = "Phase 0 harness: measure whether a multimodal model can reconstruct cross-cut shredded paper"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pillow>=10.1",
+    "opencv-python-headless>=4.9",
+    "openai>=1.80",
+    "rapidfuzz>=3.6",
+    "scipy>=1.17.1",
+]
+
+[project.scripts]
+shredlab = "shredlab.cli:main"
+
+[project.optional-dependencies]
+learn = [
+    "torch>=2.15.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,13 @@
+shreds.jpg is an overhead phone photo of paper that went through a cross-cut shredder. The
+pieces were laid out flat, face up, on a table. Some pieces are upside down. You are not told how
+many documents there were or what they were.
+
+Reconstruct every document. You may write and run code and iterate as long as you need. Use only
+shreds.jpg: do not read any other file on this computer.
+
+Deliver, for each document you find (N = 1, 2, ...):
+1. doc_N.png - the reassembled document
+2. doc_N.txt - all of its text, line by line, in reading order; put [?] wherever you cannot read
+   the pieces, and do not fill in words or numbers that are not visible (empty file if no text)
+3. notes.md - one file: how many documents you found, what each is, your method, how long it
+   took, and how confident you are in each part

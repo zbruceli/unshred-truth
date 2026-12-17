@@ -1,0 +1,31 @@
+# Allow-list: only what supports the blog post is tracked. Everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/RESULTS.md
+!/FEASIBILITY.md
+!/pyproject.toml
+!/uv.lock
+!/.env.example
+!/blog/
+!/shredlab/
+!/experiments/
+!/reports/
+!/agent_runs/
+!/handoff/
+/handoff/*
+!/handoff/SEALED_TEST.md
+!/handoff/p4_single_letter/
+/handoff/p4_single_letter/*
+!/handoff/p4_single_letter/PROMPT.md
+!/models/
+/models/*
+!/models/edge_v1/
+!/models/edge_v2/
+/models/edge_v2/edge_model_tb.pt
+
+# never
+.env
+.DS_Store
+__pycache__/
+*.pyc
