@@ -1,6 +1,7 @@
 # Allow-list: only what supports the blog post is tracked. Everything else stays local.
 /*
 !/.gitignore
+!/LICENSE
 !/README.md
 !/RESULTS.md
 !/FEASIBILITY.md
