@@ -8,7 +8,6 @@
 !/pyproject.toml
 !/uv.lock
 !/.env.example
-!/blog/
 !/shredlab/
 !/experiments/
 !/reports/
